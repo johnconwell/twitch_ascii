@@ -1,0 +1,3 @@
+# Twitch ASCII
+
+This program takes an image as input and creates a ascii text block, meant to be pasted into a twitch chat. The image can be png, jpeg, jpg. The text block is 28 characters wide on all lines, max 15 lines tall, and uses only unicode Braille characters. The first line is always blank so as not to interfere with the twitch username. The program provides a contrast slider and a brightness slider which affects the output ascii in real time. the ASCII text preview provides a button which automatically copies the contents to the clipboard.
